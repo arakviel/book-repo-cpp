@@ -1,0 +1,49 @@
+# CMake generated files and directories
+.idea
+.vscode
+/build/
+/build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+Testing/
+_CPack_Packages/
+
+# Executables and libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Object files
+*.o
+*.obj
+
+# IDE specific files
+/.idea/          # CLion
+/cmake-build-*/  # CLion build directories
+.vscode/         # Visual Studio Code
+.vs/             # Visual Studio
+/out/            # Visual Studio build directory
+*.user           # QtCreator user files
+*.pro.user*      # QtCreator project files
+
+# Log files and temporary files
+*.log
+*.tmp
+*.swp
+*~
+*.bak
+
+# macOS specific files
+.DS_Store
+
+# clang-tidy output
+/clang-tidy-fixes.patch
+
+# Profiler output
+*.prof
